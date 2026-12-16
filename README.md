@@ -18,4 +18,4 @@ Download files to your desktop and run the .py file for start recognition, you w
 
 ## Dataset
 
-[MNIST](https://keras.io/api/datasets/mnist/): 60,000 training images and 10,000 test images.
+[MNIST](https://keras.io/api/datasets/mnist/): 60,000 training images and 10,000 test images
