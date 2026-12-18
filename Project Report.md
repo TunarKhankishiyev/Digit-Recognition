@@ -201,5 +201,5 @@ Our experiments led to the following conclusions:
 
 We built and compared four models for handwritten digit recognition. Our best model, a CNN with data augmentation and dropout, reached 99.42% accuracy on the test set with only 58 errors out of 10,000 images, compared with 755 errors for the logistic regression baseline. It also stayed accurate when the digits were shifted, and our confidence rule allows uncertain cases to be passed to a person. Finally, we created a drawing demo with feedback saving, so that the system can improve with real data in the future.
 
-In future work we plan to test the model on real scanned forms, extend it to multi-digit numbers, tune more hyperparameters, and use the saved user feedback to retrain the model.
+In future work we plan to test the model on real scanned forms, extend it to multi-digit numbers, tune more hyperparameters, and use the saved user feedback to retrain the model
 
