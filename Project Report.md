@@ -1,6 +1,6 @@
 # Intelligent Handwritten Digit Recognition
 
-**Artificial Intelligence, Team Project (Topic 7)**
+**Artificial Intelligence, Team Project 
 
 Authors: Aliyev Huseyn and Xankisiyev Tunar
 
