@@ -199,17 +199,3 @@ We built and compared four models for handwritten digit recognition. Our best mo
 
 In future work we plan to test the model on real scanned forms, extend it to multi-digit numbers, tune more hyperparameters, and use the saved user feedback to retrain the model.
 
-## 10. Project Files
-
-| File | Content |
-| --- | --- |
-| `digit_recognition.ipynb` | Full code of the project |
-| `models/best_model.keras` | Saved best model (Model C) |
-| `results/model_comparison.csv` | Comparison of all models |
-| `results/classification_report.txt` | Per-class metrics |
-| `results/confusion_matrix.png`, `results/errors.png` | Confusion matrix and most confident mistakes |
-| `results/learning_curves.png` | Training and validation loss curves |
-| `results/tuning.csv` | Learning-rate tuning results |
-| `results/confidence_thresholds.csv` | Confidence threshold analysis |
-| `results/robustness.csv`, `results/robustness.png` | Shift robustness results |
-| `feedback/` | Images and CSV saved from user feedback |
