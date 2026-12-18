@@ -2,7 +2,11 @@
 
 **Artificial Intelligence, Team Project 
 
-Authors: Aliyev Huseyn and Xankisiyev Tunar
+Authors: 
+
+- Huseyn Aliyev
+  
+- Tunar Khankishiyev
 
 ## 1. Introduction
 
